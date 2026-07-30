@@ -1,0 +1,3 @@
+potenciometro
+barrera
+semaforo
